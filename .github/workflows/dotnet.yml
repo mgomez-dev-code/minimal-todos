@@ -1,22 +1,23 @@
 name: .NET 9 CI
 
 on:
+  workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [main]
     paths:
-      - 'MinimalTodos.API/**/*.cs'
-      - 'MinimalTodos.Tests/**/*.cs'
-      - 'MinimalTodos.API/**/*.csproj'
-      - 'MinimalTodos.Tests/**/*.csproj'
-      - '.github/workflows/dotnet.yml'
+      - "MinimalTodos.API/**/*.cs"
+      - "MinimalTodos.Tests/**/*.cs"
+      - "MinimalTodos.API/**/*.csproj"
+      - "MinimalTodos.Tests/**/*.csproj"
+      - ".github/workflows/dotnet.yml"
   pull_request:
-    branches: [ main ]
+    branches: [main]
     paths:
-      - 'MinimalTodos.API/**/*.cs'
-      - 'MinimalTodos.Tests/**/*.cs'
-      - 'MinimalTodos.API/**/*.csproj'
-      - 'MinimalTodos.Tests/**/*.csproj'
-      - '.github/workflows/dotnet.yml'
+      - "MinimalTodos.API/**/*.cs"
+      - "MinimalTodos.Tests/**/*.cs"
+      - "MinimalTodos.API/**/*.csproj"
+      - "MinimalTodos.Tests/**/*.csproj"
+      - ".github/workflows/dotnet.yml"
 
 jobs:
   build:
